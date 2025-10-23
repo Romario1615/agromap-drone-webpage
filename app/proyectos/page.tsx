@@ -214,7 +214,7 @@ export default function Proyectos() {
                 ))}
               </div>
               <p className="text-gray-300 mb-4">
-                "La precisión del mapeo nos permitió optimizar el riego y aumentar el rendimiento en un 15%. Excelente trabajo."
+                &quot;La precisión del mapeo nos permitió optimizar el riego y aumentar el rendimiento en un 15%. Excelente trabajo.&quot;
               </p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-full flex items-center justify-center text-white font-bold group-hover:scale-110 transition-transform">
@@ -236,7 +236,7 @@ export default function Proyectos() {
                 ))}
               </div>
               <p className="text-gray-300 mb-4">
-                "Rapidez y profesionalismo. Entregaron el levantamiento topográfico en 48 horas con precisión milimétrica."
+                &quot;Rapidez y profesionalismo. Entregaron el levantamiento topográfico en 48 horas con precisión milimétrica.&quot;
               </p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center text-white font-bold group-hover:scale-110 transition-transform">
@@ -258,7 +258,7 @@ export default function Proyectos() {
                 ))}
               </div>
               <p className="text-gray-300 mb-4">
-                "Detectaron 320 paneles defectuosos que pasamos por alto. El ROI fue inmediato. Altamente recomendados."
+                &quot;Detectaron 320 paneles defectuosos que pasamos por alto. El ROI fue inmediato. Altamente recomendados.&quot;
               </p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 bg-gradient-to-br from-orange-500 to-orange-600 rounded-full flex items-center justify-center text-white font-bold group-hover:scale-110 transition-transform">
